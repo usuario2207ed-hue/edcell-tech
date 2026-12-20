@@ -17,14 +17,14 @@ Ferramentas úteis, jogos grátis e soluções digitais — direto no navegador,
 
 | Ferramenta | O que faz | Link |
 |---|---|---|
-| 📄 Gerador de Currículo | Crie seu currículo online | [Abrir](https://www.edcelltech.com.br/curriculo) |
+| 📄 Gerador de Currículo | Crie seu currículo online | [Abrir](https://www.edcelltech.com.br/curriculo-online/index.php) |
 | 🔳 Gerador de QR Code | Crie QR Codes em segundos | [Abrir](https://www.edcelltech.com.br/barra-de-codigo) |
-| 🧮 Calculadora | Cálculos do dia a dia | [Abrir](https://www.edcelltech.com.br/calculadora) |
+| 🧮 Calculadora | Cálculos do dia a dia | [Abrir](https://www.edcelltech.com.br/ferramentas-online/calculadora/index.html) |
 | ⚡ SpeedTest | Teste a velocidade da sua internet | [Abrir](https://www.edcelltech.com.br/speedtest) |
-| 🕵️ Detetive IA | Investigação e análise com IA | [Abrir](https://www.edcelltech.com.br/detetive-ia) |
+| 🕵️ Detetive IA | Investigação e análise com IA | [Abrir](https://www.edcelltech.com.br/seguranca-digital/detetive-de-encurtadores/index.html) |
 | 🗺️ Edcell Maps | Mapas e rotas | [Abrir](https://www.edcelltech.com.br/maps) |
 
-👉 [Ver todas as ferramentas](https://www.edcelltech.com.br/ferramentas)
+👉 [Ver todas as ferramentas](https://www.edcelltech.com.br/#categorias)
 
 ## 🎮 Jogos grátis
 
@@ -37,7 +37,7 @@ Ferramentas úteis, jogos grátis e soluções digitais — direto no navegador,
 | 🎱 Sinuca | [Jogar](https://www.edcelltech.com.br/sinuca) |
 | 🚛 RodoCell | [Jogar](https://www.edcelltech.com.br/rodocell) |
 
-👉 [Ver todos os jogos](https://www.edcelltech.com.br/jogos)
+👉 [Ver todos os jogos](https://www.edcelltech.com.br/jogos-e-entretenimento/jogos-online/index.html)
 
 ## 🧩 Extensão para Chrome
 
@@ -52,7 +52,7 @@ Instale a extensão oficial da EDCELL-TECH na Chrome Web Store:
 - ▶️ YouTube: [@Edcell-Tech](https://www.youtube.com/@Edcell-Tech)
 - 💼 LinkedIn: [edcel2207](https://www.linkedin.com/in/edcel2207)
 - 📌 Pinterest: [edcel2207](https://www.pinterest.com/edcel2207/)
-- 👍 Facebook: [Edcell-Tech](https://www.facebook.com/Edcell-Tech)
+- 👍 Facebook: [Edcell-Tech](https://www.facebook.com/people/Edcell-Tech/61594432582027/)
 
 ## 💚 Apoie o projeto
 
