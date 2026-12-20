@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="1000389438_4_icrt.jpg" alt="Logo oficial EDCELL-TECH" width="220" />
+  <img src="https://raw.githubusercontent.com/usuario2207ed-hue/edcell-tech/main/1000389438_4_icrt.jpg?v=20261220" alt="Logo oficial EDCELL-TECH" width="220" />
 </p>
 
 # 🚀 EDCELL-TECH
@@ -30,12 +30,12 @@ Ferramentas úteis, jogos grátis e soluções digitais — direto no navegador,
 
 | Jogo | Link |
 |---|---|
-| 🧱 Tetris | [Jogar](https://www.edcelltech.com.br/tetris) |
-| ♟️ Xadrez | [Jogar](https://www.edcelltech.com.br/xadrez) |
-| ⚫ Damas | [Jogar](https://www.edcelltech.com.br/damas) |
-| 🐍 Snake | [Jogar](https://www.edcelltech.com.br/snake) |
-| 🎱 Sinuca | [Jogar](https://www.edcelltech.com.br/sinuca) |
-| 🚛 RodoCell | [Jogar](https://www.edcelltech.com.br/rodocell) |
+| 🧱 Tetris | [Jogar](https://www.edcelltech.com.br/jogos-e-entretenimento/tetris/index.html) |
+| ♟️ Xadrez | [Jogar](https://www.edcelltech.com.br/jogos-e-entretenimento/xadrez/index.html) |
+| ⚫ Damas | [Jogar](https://www.edcelltech.com.br/jogos-e-entretenimento/damas/index.html) |
+| 🐍 Snake | [Jogar](https://www.edcelltech.com.br/jogos-e-entretenimento/snake/index.html) |
+| 🎱 Sinuca | [Jogar](https://www.edcelltech.com.br/jogos-e-entretenimento/sinuca/index.html) |
+| 🚛 RodoCell | [Jogar](https://www.edcelltech.com.br/jogos-e-entretenimento/rodocell/index.html) |
 
 👉 [Ver todos os jogos](https://www.edcelltech.com.br/jogos-e-entretenimento/jogos-online/index.html)
 
